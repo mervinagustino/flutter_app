@@ -1,0 +1,15 @@
+Zirtech Scanner release verification
+Date: 2026-12-11 UTC
+Android app: 3.12.0+42
+Release APK: dist/Zirtech_Scanner_v3.12.apk
+ESP32 firmware compatibility: v3.12 (unchanged Bluetooth Classic SPP protocol)
+
+APK build: PASS with Flutter 3.50.2; output size 48.9 MB.
+
+Updates: scrollable 2D/3D visualizer; contour and peak overlays; voxel-style response blocks; independently selectable target-ID layers; KML placemarks labeled and color-coded by target. Each GPS-tagged placemark includes target, ID, mode, measurements, timestamp, coordinates, and GPS accuracy. The Android app requests phone location when a scan starts and saves through Android's file picker.
+
+Static analysis: no errors or warnings; three informational deprecation notices for package:flutter/material.dart.
+
+Unit tests: attempted, but the sandbox's x86-emulated Dart test worker subprocesses segfaulted before test execution. Tests are present for controller target layers and KML anomaly labels/styles.
+
+Hardware validation: not performed. GPS permission, phone-location accuracy, Bluetooth, scan rendering, and Android file-picker behavior require testing on a physical Android device with the ESP32.

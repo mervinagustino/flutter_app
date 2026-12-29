@@ -1,0 +1,22 @@
+name: zirtech_scanner
+description: Zirtech ESP32 scanner for Android SPP and Windows Bluetooth COM ports.
+version: 3.22.2+55
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_selector: ^1.1.0
+  flutter_libserialport:
+    path: vendor/flutter_libserialport
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,7 @@
+# Copy this file to local.properties on a local build machine.
+# Do not commit local.properties; its paths are machine-specific.
+flutter.sdk=/absolute/path/to/flutter
+sdk.dir=/absolute/path/to/Android/Sdk
+flutter.buildMode=release
+flutter.versionName=3.22.2
+flutter.versionCode=54
